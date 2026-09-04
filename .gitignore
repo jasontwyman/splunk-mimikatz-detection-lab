@@ -1,0 +1,25 @@
+# Generated caches and temporary outputs
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Never commit archives, executables, or credential material
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.exe
+*.dll
+*.ps1
+*.bat
+*.cmd
+*.key
+*.pfx
+*.p12
+.env
+secrets.*
